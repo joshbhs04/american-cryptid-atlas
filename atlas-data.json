@@ -59,10 +59,16 @@
       "id": "c7",
       "name": "Kushtaka",
       "wiki": "https://en.wikipedia.org/wiki/Kushtaka",
-      "classification": "Supernatural / folklore",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "Otter-associated beings in Tlingit traditions; details vary.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Tlingit",
+      "cultural_regions": [
+        "Alaska"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c8",
@@ -112,11 +118,17 @@
     {
       "id": "c13",
       "name": "Thunderbird",
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)",
-      "classification": "Winged",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)",
+      "classification": "Indigenous legend",
+      "description": "Thunder-associated beings appear in distinct traditions; this is not a single universal account.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Multiple distinct Indigenous nations",
+      "cultural_regions": [
+        "Arizona"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c14",
@@ -131,10 +143,18 @@
       "id": "c15",
       "name": "Skinwalker",
       "wiki": "https://en.wikipedia.org/wiki/Skin-walker",
-      "classification": "Supernatural / folklore",
-      "description": "A figure in Navajo traditions concerning harmful witchcraft; not a zoological species.",
-      "account_type": "Traditional belief",
-      "habitat": "Not applicable"
+      "classification": "Indigenous legend",
+      "description": "A culturally sensitive subject associated with harmful witchcraft; no practices or locations are provided.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Diné",
+      "cultural_regions": [
+        "Arizona",
+        "New Mexico",
+        "Utah"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c16",
@@ -329,10 +349,16 @@
       "id": "c37",
       "name": "Pukwudgie",
       "wiki": "https://en.wikipedia.org/wiki/Pukwudgie",
-      "classification": "Humanoid / wildman",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "Small beings appearing in regional Indigenous narratives.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Wampanoag",
+      "cultural_regions": [
+        "Massachusetts"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c38",
@@ -428,19 +454,31 @@
       "id": "c48",
       "name": "Menehune",
       "wiki": "https://en.wikipedia.org/wiki/Menehune",
-      "classification": "Humanoid / wildman",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "Small people associated with traditional accounts of skilled construction.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Native Hawaiian",
+      "cultural_regions": [
+        "Hawaii"
+      ],
+      "source": "https://www.pacificworlds.com/kawaihae/stories/story2.cfm",
+      "review_status": "Public reference located; further cultural review needed"
     },
     {
       "id": "c49",
       "name": "Moʻo",
       "wiki": "https://en.wikipedia.org/wiki/Mo%CA%BBo",
-      "classification": "Aquatic",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "Reptilian beings associated with water in Hawaiian traditions.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Native Hawaiian",
+      "cultural_regions": [
+        "Hawaii"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c50",
@@ -455,10 +493,16 @@
       "id": "c51",
       "name": "Nightmarchers",
       "wiki": "https://en.wikipedia.org/wiki/Nightmarchers",
-      "classification": "Supernatural / folklore",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "Traditions of nocturnal spirit processions; accounts vary among families.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Native Hawaiian",
+      "cultural_regions": [
+        "Hawaii"
+      ],
+      "source": "https://www.pacificworlds.com/kawaihae/stories/story2.cfm",
+      "review_status": "Public reference located; further cultural review needed"
     },
     {
       "id": "c52",
@@ -743,10 +787,16 @@
       "id": "c83",
       "name": "Pamola",
       "wiki": "https://en.wikipedia.org/wiki/Pamola",
-      "classification": "Supernatural / folklore",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "A mountain-associated spiritual being in Penobscot tradition.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Penobscot",
+      "cultural_regions": [
+        "Maine"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c84",
@@ -860,10 +910,18 @@
       "id": "c96",
       "name": "Wendigo",
       "wiki": "https://en.wikipedia.org/wiki/Wendigo",
-      "classification": "Supernatural / folklore",
-      "description": null,
-      "account_type": "Not yet reviewed",
-      "habitat": "Not yet reviewed"
+      "classification": "Indigenous legend",
+      "description": "A figure associated in some traditions with hunger and destructive excess.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Various Algonquian-speaking nations",
+      "cultural_regions": [
+        "Minnesota",
+        "Wisconsin",
+        "Michigan"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c97",
@@ -968,10 +1026,16 @@
       "id": "c108",
       "name": "Thunderbird",
       "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)",
-      "classification": "Winged",
-      "description": "Powerful bird figure in diverse Indigenous traditions; meanings vary by nation.",
-      "account_type": "Traditional belief",
-      "habitat": "Not applicable"
+      "classification": "Indigenous legend",
+      "description": "Thunder-associated beings appear in distinct traditions; this is not a single universal account.",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "nations": "Multiple distinct Indigenous nations",
+      "cultural_regions": [
+        "Nebraska"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     },
     {
       "id": "c109",
@@ -1755,6 +1819,249 @@
       "description": null,
       "account_type": "Not yet reviewed",
       "habitat": "Not yet reviewed"
+    },
+    {
+      "id": "ind1",
+      "name": "Deer Woman",
+      "wiki": "https://en.wikipedia.org/wiki/Deer_Woman",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Deer-associated woman appearing in distinct traditions, sometimes in stories of moral responsibility.",
+      "nations": "Multiple Plains and Eastern Woodlands nations",
+      "cultural_regions": [
+        "Oklahoma"
+      ],
+      "source": "https://www.pioneerwomanmuseum.com/history/archives/11-2018",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind2",
+      "name": "Uktena",
+      "wiki": "https://en.wikipedia.org/wiki/Horned_Serpent",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Horned serpent appearing in stories of danger and heroic encounters.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Tennessee",
+        "Georgia",
+        "Oklahoma"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind3",
+      "name": "Nunnehi",
+      "wiki": "https://en.wikipedia.org/wiki/Nunnehi",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Spirit people described in public stories as helpers of the Cherokee.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Tennessee",
+        "Georgia",
+        "Oklahoma"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind4",
+      "name": "Yunwi Tsunsdi",
+      "wiki": "https://en.wikipedia.org/wiki/Yunwi_Tsunsdi",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Little people associated with nature and respectful conduct.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Tennessee",
+        "Georgia",
+        "Oklahoma"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind5",
+      "name": "Tlanuwa",
+      "wiki": "https://en.wikipedia.org/wiki/Tlanuwa",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Great birds of prey in Cherokee narratives.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Tennessee",
+        "Georgia"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind6",
+      "name": "Tsul’kalu",
+      "wiki": "https://en.wikipedia.org/wiki/Tsul_Kalu",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "A giant associated with Cherokee mountain stories.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Tennessee"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind7",
+      "name": "Jistu",
+      "wiki": "https://en.wikipedia.org/wiki/Cherokee_mythology",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Rabbit figure in traditional stories.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Oklahoma"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind8",
+      "name": "Ani-Hyuntikwalaski",
+      "wiki": "https://en.wikipedia.org/wiki/Cherokee_mythology",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Thunder beings associated with storms.",
+      "nations": "Cherokee",
+      "cultural_regions": [
+        "North Carolina",
+        "Oklahoma"
+      ],
+      "source": "https://visitcherokeenc.com/culture/",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind9",
+      "name": "Raven (Yéil)",
+      "wiki": "https://en.wikipedia.org/wiki/Raven_Tales",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "A central figure in instructive and humorous narratives; stories may have clan-specific protocols.",
+      "nations": "Tlingit",
+      "cultural_regions": [
+        "Alaska"
+      ],
+      "source": "https://festival.si.edu/articles/1984/alaska-native-oral-tradition",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind10",
+      "name": "Raven (Yup’ik traditions)",
+      "wiki": "https://en.wikipedia.org/wiki/Raven_Tales",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Raven appears in stories shared by elders in southwestern Alaska.",
+      "nations": "Yup’ik",
+      "cultural_regions": [
+        "Alaska"
+      ],
+      "source": "https://muse.jhu.edu/book/98438",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind18",
+      "name": "Mishipeshu",
+      "wiki": "https://en.wikipedia.org/wiki/Underwater_panther",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Powerful water-associated being in Great Lakes traditions.",
+      "nations": "Anishinaabe",
+      "cultural_regions": [
+        "Michigan",
+        "Wisconsin",
+        "Minnesota"
+      ],
+      "source": "https://erenow.org/common/american-myths-legends-tall-tales-3-volumes-encyclopedia-american-folklore/444.php",
+      "review_status": "Public reference located; further cultural review needed"
+    },
+    {
+      "id": "ind19",
+      "name": "Flying Head",
+      "wiki": "https://en.wikipedia.org/wiki/Flying_Head",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "A supernatural head appearing in traditional narratives.",
+      "nations": "Haudenosaunee",
+      "cultural_regions": [
+        "New York"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
+    },
+    {
+      "id": "ind20",
+      "name": "Stonecoat",
+      "wiki": "https://en.wikipedia.org/wiki/Stonecoat",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Stone-associated giants in traditional narratives.",
+      "nations": "Haudenosaunee",
+      "cultural_regions": [
+        "New York"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
+    },
+    {
+      "id": "ind21",
+      "name": "Nanabozho",
+      "wiki": "https://en.wikipedia.org/wiki/Nanabozho",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "A culture hero and transformative figure in oral traditions.",
+      "nations": "Anishinaabe",
+      "cultural_regions": [
+        "Michigan",
+        "Wisconsin",
+        "Minnesota"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
+    },
+    {
+      "id": "ind22",
+      "name": "Nimerigar",
+      "wiki": "https://en.wikipedia.org/wiki/Nimerigar",
+      "classification": "Indigenous legend",
+      "account_type": "Oral tradition",
+      "habitat": "Cultural region (not habitat)",
+      "description": "Little people in stories associated with the region; historical interpretations vary.",
+      "nations": "Shoshone",
+      "cultural_regions": [
+        "Wyoming"
+      ],
+      "source": null,
+      "review_status": "Preliminary; community-specific source needed"
     }
   ],
   "regional_entries": [
@@ -1847,7 +2154,7 @@
       "region": "Arizona",
       "name": "Thunderbird",
       "signature": false,
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
     },
     {
       "creature_id": "c14",
@@ -2211,7 +2518,7 @@
       "region": "Illinois",
       "name": "Thunderbird",
       "signature": false,
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
     },
     {
       "creature_id": "c59",
@@ -2505,7 +2812,7 @@
       "region": "Massachusetts",
       "name": "Thunderbird",
       "signature": false,
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
     },
     {
       "creature_id": "c92",
@@ -2841,7 +3148,7 @@
       "region": "New Mexico",
       "name": "Thunderbird",
       "signature": false,
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
     },
     {
       "creature_id": "c22",
@@ -3135,7 +3442,7 @@
       "region": "Pennsylvania",
       "name": "Thunderbird",
       "signature": false,
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
     },
     {
       "creature_id": "c144",
@@ -3534,7 +3841,7 @@
       "region": "Washington",
       "name": "Thunderbird",
       "signature": false,
-      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(cryptozoology)"
+      "wiki": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
     },
     {
       "creature_id": "c176",
@@ -3745,6 +4052,237 @@
       "name": "Lusca",
       "signature": false,
       "wiki": "https://en.wikipedia.org/wiki/Lusca"
+    },
+    {
+      "creature_id": "ind1",
+      "region": "Oklahoma",
+      "name": "Deer Woman",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Deer_Woman"
+    },
+    {
+      "creature_id": "ind2",
+      "region": "North Carolina",
+      "name": "Uktena",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Horned_Serpent"
+    },
+    {
+      "creature_id": "ind2",
+      "region": "Tennessee",
+      "name": "Uktena",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Horned_Serpent"
+    },
+    {
+      "creature_id": "ind2",
+      "region": "Georgia",
+      "name": "Uktena",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Horned_Serpent"
+    },
+    {
+      "creature_id": "ind2",
+      "region": "Oklahoma",
+      "name": "Uktena",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Horned_Serpent"
+    },
+    {
+      "creature_id": "ind3",
+      "region": "North Carolina",
+      "name": "Nunnehi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nunnehi"
+    },
+    {
+      "creature_id": "ind3",
+      "region": "Tennessee",
+      "name": "Nunnehi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nunnehi"
+    },
+    {
+      "creature_id": "ind3",
+      "region": "Georgia",
+      "name": "Nunnehi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nunnehi"
+    },
+    {
+      "creature_id": "ind3",
+      "region": "Oklahoma",
+      "name": "Nunnehi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nunnehi"
+    },
+    {
+      "creature_id": "ind4",
+      "region": "North Carolina",
+      "name": "Yunwi Tsunsdi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Yunwi_Tsunsdi"
+    },
+    {
+      "creature_id": "ind4",
+      "region": "Tennessee",
+      "name": "Yunwi Tsunsdi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Yunwi_Tsunsdi"
+    },
+    {
+      "creature_id": "ind4",
+      "region": "Georgia",
+      "name": "Yunwi Tsunsdi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Yunwi_Tsunsdi"
+    },
+    {
+      "creature_id": "ind4",
+      "region": "Oklahoma",
+      "name": "Yunwi Tsunsdi",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Yunwi_Tsunsdi"
+    },
+    {
+      "creature_id": "ind5",
+      "region": "North Carolina",
+      "name": "Tlanuwa",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Tlanuwa"
+    },
+    {
+      "creature_id": "ind5",
+      "region": "Tennessee",
+      "name": "Tlanuwa",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Tlanuwa"
+    },
+    {
+      "creature_id": "ind5",
+      "region": "Georgia",
+      "name": "Tlanuwa",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Tlanuwa"
+    },
+    {
+      "creature_id": "ind6",
+      "region": "North Carolina",
+      "name": "Tsul’kalu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Tsul_Kalu"
+    },
+    {
+      "creature_id": "ind6",
+      "region": "Tennessee",
+      "name": "Tsul’kalu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Tsul_Kalu"
+    },
+    {
+      "creature_id": "ind7",
+      "region": "North Carolina",
+      "name": "Jistu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Cherokee_mythology"
+    },
+    {
+      "creature_id": "ind7",
+      "region": "Oklahoma",
+      "name": "Jistu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Cherokee_mythology"
+    },
+    {
+      "creature_id": "ind8",
+      "region": "North Carolina",
+      "name": "Ani-Hyuntikwalaski",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Cherokee_mythology"
+    },
+    {
+      "creature_id": "ind8",
+      "region": "Oklahoma",
+      "name": "Ani-Hyuntikwalaski",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Cherokee_mythology"
+    },
+    {
+      "creature_id": "ind9",
+      "region": "Alaska",
+      "name": "Raven (Yéil)",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Raven_Tales"
+    },
+    {
+      "creature_id": "ind10",
+      "region": "Alaska",
+      "name": "Raven (Yup’ik traditions)",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Raven_Tales"
+    },
+    {
+      "creature_id": "ind18",
+      "region": "Michigan",
+      "name": "Mishipeshu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Underwater_panther"
+    },
+    {
+      "creature_id": "ind18",
+      "region": "Wisconsin",
+      "name": "Mishipeshu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Underwater_panther"
+    },
+    {
+      "creature_id": "ind18",
+      "region": "Minnesota",
+      "name": "Mishipeshu",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Underwater_panther"
+    },
+    {
+      "creature_id": "ind19",
+      "region": "New York",
+      "name": "Flying Head",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Flying_Head"
+    },
+    {
+      "creature_id": "ind20",
+      "region": "New York",
+      "name": "Stonecoat",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Stonecoat"
+    },
+    {
+      "creature_id": "ind21",
+      "region": "Michigan",
+      "name": "Nanabozho",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nanabozho"
+    },
+    {
+      "creature_id": "ind21",
+      "region": "Wisconsin",
+      "name": "Nanabozho",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nanabozho"
+    },
+    {
+      "creature_id": "ind21",
+      "region": "Minnesota",
+      "name": "Nanabozho",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nanabozho"
+    },
+    {
+      "creature_id": "ind22",
+      "region": "Wyoming",
+      "name": "Nimerigar",
+      "signature": false,
+      "wiki": "https://en.wikipedia.org/wiki/Nimerigar"
     }
   ],
   "locations": [
