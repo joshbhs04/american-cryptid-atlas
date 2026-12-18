@@ -9,8 +9,7 @@ const real=d.locations.filter(l=>!l.fictional&&Number.isFinite(l.latitude)&&Numb
 const jokes=d.fictional_sightings||[];
 const count=r=>d.regional_entries.filter(e=>e.region===r).length;
 const allRegions=[...new Set(d.regional_entries.map(e=>e.region))].sort();
-function jokeCard(l){const a=make('article',undefined,'joke-panel');a.append(make('span','FICTIONAL JOKE','fiction-label'),make('h3',l.name),make('p',l.place),make('p','An entirely fictional campfire dispatch. Not a historical report or expedition destination.'),link('Read the dispatch',encounterURL(l)));return a}
-if($('#campfire')){$('#campfire').append(make('h2','Campfire jokes'),make('p','Just for fun. These invented stories are separate from historical records.'));for(const l of jokes)$('#campfire').append(jokeCard(l))}
+function jokeCard(l){const a=make('article',undefined,'joke-panel');a.append(make('span','UFO / UAP','tag'),make('h3',l.name),make('p',l.place),link('View encounter',encounterURL(l)));return a}
 if($('#state-extras')){const r=new URLSearchParams(location.search).get('region');if(allRegions.includes(r)){const box=make('section',undefined,'panel');const n=real.filter(l=>nameState(l)===r).length;box.append(make('h2','Mapped records in '+r),make('p',n+' historical or folklore locations currently mapped.'));if(n)box.append(link('View '+r+' sightings','sightings.html?state='+encodeURIComponent(r)));else box.append(make('p','No mapped records yet. Directory associations are not sighting locations.'));$('#state-extras').append(box);jokes.filter(l=>nameState(l)===r).forEach(l=>$('#state-extras').append(jokeCard(l)))}}
 if($('#actual-state-map')){
  const host=$('#actual-state-map'), list=$('#state-links'), status=$('#state-info');
