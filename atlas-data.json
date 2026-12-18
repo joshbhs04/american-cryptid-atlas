@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "creatures": [
     {
       "id": "c1",
@@ -4681,6 +4681,23 @@
       "description": "A large bird encounter was reported.",
       "public_access": "unknown",
       "verification": "Secondary account; original evidence and coordinates not independently verified"
+    }
+  ],
+  "fictional_sightings": [
+    {
+      "id": "joke-furlong-mothership",
+      "name": "Alien mothership at Jason (last name redacted)’s house",
+      "place": "Furlong area, Pennsylvania",
+      "latitude": 40.2961,
+      "longitude": -75.0822,
+      "date": null,
+      "kind": "Fictional joke",
+      "accuracy": "Approximate Furlong community location only—not a residence",
+      "description": "An entirely fictional dispatch from the Furlong area: a supposed alien mothership was allegedly spotted hovering near Jason (last name redacted)’s house. No witnesses, no evidence, and absolutely no reason to check the neighborhood. This is an inside joke, not a real sighting.",
+      "fictional": true,
+      "verification": "Fictional / humor — invented for the Atlas",
+      "public_access": "Not a destination",
+      "location_source": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/1203644"
     }
   ]
 }
